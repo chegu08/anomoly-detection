@@ -1,0 +1,69 @@
+# -------------------------
+# Python cache and metadata
+# -------------------------
+**/__pycache__/
+**/*.py[cod]
+*.so
+*.egg
+*.egg-info/
+.eggs/
+
+# -------------------------
+# Project-specific ignores
+# -------------------------
+**/*.pth
+**/*.mp4
+**/FINAL_DATASET/
+
+# -------------------------
+# Environment / virtualenv
+# -------------------------
+.env
+.venv/
+env/
+venv/
+ENV/
+*.env
+
+# -------------------------
+# Data and generated files
+# -------------------------
+**/*.csv
+**/*.tsv
+**/*.jsonl
+**/*.xlsx
+**/*.zip
+**/*.tar
+**/*.tar.gz
+**/*.gz
+**/*.pkl
+**/*.h5
+**/*.npy
+**/*.npz
+**/*.log
+**/*.tmp
+**/*.bak
+
+# -------------------------
+# OS / Editor junk
+# -------------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# -------------------------
+# Jupyter / Notebook cache
+# -------------------------
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# -------------------------
+# Temporary or output dirs
+# -------------------------
+output/
+build/
+dist/
+temp/
+tmp/
